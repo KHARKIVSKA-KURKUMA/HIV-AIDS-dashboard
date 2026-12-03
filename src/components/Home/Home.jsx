@@ -125,8 +125,6 @@ const Home = () => {
                 <Activity size={18} />
                 Моніторинг показників
               </span>
-
-              <ShieldCheck size={20} />
             </VisualHeader>
 
             <div className="visual-title">Динаміка випадків ВІЛ</div>

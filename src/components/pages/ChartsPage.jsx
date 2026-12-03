@@ -1,4 +1,5 @@
-import { useMemo, useState } from "react";
+
+import { useMemo, useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowLeft,
@@ -59,6 +60,20 @@ export default function ChartsPage() {
   const [selectedYear, setSelectedYear] = useState(years[0] ?? "");
 
   const [selectedMonth, setSelectedMonth] = useState(MONTHS[0]);
+
+const availableMonths = useMemo(
+  () =>
+    MONTHS.filter(
+      (month) => Object.keys(data[selectedYear]?.[month] ?? {}).length > 0,
+    ),
+  [selectedYear],
+);
+
+  useEffect(() => {
+    if (!availableMonths.includes(selectedMonth)) {
+      setSelectedMonth(availableMonths[0] ?? "");
+    }
+  }, [availableMonths, selectedMonth]);
 
   const regionData = useMemo(() => {
     const monthData = data[selectedYear]?.[selectedMonth];
@@ -166,7 +181,7 @@ export default function ChartsPage() {
             value={selectedMonth}
             onChange={(e) => setSelectedMonth(e.target.value)}
           >
-            {MONTHS.map((month) => (
+            {availableMonths.map((month) => (
               <option key={month} value={month}>
                 {MONTH_LABELS[month]}
               </option>

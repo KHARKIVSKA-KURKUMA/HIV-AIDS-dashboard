@@ -179,6 +179,7 @@ const REGION_ALIASES = {
     "ternopil oblast",
     "ternopilska oblast",
     "тернопільська",
+    "Тернопільська",
     "тернопільська область",
     "Ternopil'",
   ],
