@@ -4,6 +4,8 @@ import Layout from "./components/Layout/Layout";
 import ChartsPage from "./components/pages/ChartsPage";
 import { GlobalStyle } from "./GlobalStyles";
 import MapPage from "./components/pages/MapPage";
+import ForecastingPage from "./components/pages/ForecastingPage";
+
 
 function App() {
   return (
@@ -17,6 +19,7 @@ function App() {
             <Route index element={<Home />} />
             <Route path="charts" element={<ChartsPage />} />
             <Route path="map" element={<MapPage />} />
+            <Route path="forecasting" element={<ForecastingPage />} />
           </Route>
         </Routes>
       </BrowserRouter>

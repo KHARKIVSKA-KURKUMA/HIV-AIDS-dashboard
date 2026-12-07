@@ -1,4 +1,3 @@
-
 import { useMemo, useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -61,13 +60,13 @@ export default function ChartsPage() {
 
   const [selectedMonth, setSelectedMonth] = useState(MONTHS[0]);
 
-const availableMonths = useMemo(
-  () =>
-    MONTHS.filter(
-      (month) => Object.keys(data[selectedYear]?.[month] ?? {}).length > 0,
-    ),
-  [selectedYear],
-);
+  const availableMonths = useMemo(
+    () =>
+      MONTHS.filter(
+        (month) => Object.keys(data[selectedYear]?.[month] ?? {}).length > 0,
+      ),
+    [selectedYear],
+  );
 
   useEffect(() => {
     if (!availableMonths.includes(selectedMonth)) {
@@ -331,7 +330,9 @@ const availableMonths = useMemo(
       </Grid>
 
       <Footer>
-        <span>© {new Date().getFullYear()} HIV Forecast</span>
+        <span>
+          © 2026 National Aerospace University «Kharkiv Aviation Institute»
+        </span>
         <span>Платформа епідеміологічної аналітики</span>
       </Footer>
     </Container>

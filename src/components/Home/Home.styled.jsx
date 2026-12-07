@@ -242,7 +242,7 @@ export const SectionHeading = styled.div`
 
 export const FeaturesGrid = styled.div`
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 
   @media (max-width: 1050px) {
@@ -260,11 +260,21 @@ export const FeatureCard = styled.article`
   border-radius: 18px;
   background: #122238b3;
   transition: all 0.25s ease;
-
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
   &:hover {
-    transform: translateY(-6px);
-    border-color: #38bdf880;
-    background: #172c45;
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 30px rgba(56, 189, 248, 0.12);
+  }
+  &:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 4px;
   }
 `;
 
@@ -284,6 +294,16 @@ export const FeatureTitle = styled.h3`
   color: #f1f6ff;
   font-size: 17px;
   margin: 0 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  svg {
+    flex-shrink: 0;
+    color: #38bdf8;
+    transition: transform 0.25s ease;
+  }
 `;
 
 export const FeatureDescription = styled.p`
@@ -292,7 +312,6 @@ export const FeatureDescription = styled.p`
   line-height: 1.8;
   margin: 0;
 `;
-
 export const Footer = styled.footer`
   display: flex;
   justify-content: space-between;

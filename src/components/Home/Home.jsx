@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
-import { Activity, ArrowRight, MapPinned, ShieldCheck } from "lucide-react";
+import { Activity, ArrowRight, MapPinned } from "lucide-react";
 
 import data from "../../../data/HIVStats.json";
 import { MONTHS, MONTH_LABELS } from "../consts";
@@ -184,13 +184,11 @@ const Home = () => {
             const Icon = feature.icon;
 
             return (
-              <FeatureCard key={feature.title}>
+              <FeatureCard as={Link} to={feature.path} key={feature.title}>
                 <IconBox>
                   <Icon size={25} />
                 </IconBox>
-
                 <FeatureTitle>{feature.title}</FeatureTitle>
-
                 <FeatureDescription>{feature.description}</FeatureDescription>
               </FeatureCard>
             );
