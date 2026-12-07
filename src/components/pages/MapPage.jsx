@@ -1,8 +1,15 @@
 import { Link } from "react-router-dom";
-import { ArrowLeft, Activity, BarChart3, CalendarDays } from "lucide-react";
+import {
+  ArrowLeft,
+  Activity,
+  BarChart3,
+  CalendarDays,
+  TrendingUp,
+} from "lucide-react";
 
 import UkraineMap from "../MapComponents/UkraineMap";
 import { useMapFilters } from "../MapComponents/useMapFilters";
+import NavigationButton from "../UniversalComponents/NavigationButton";
 
 import {
   MapWrapper,
@@ -12,7 +19,7 @@ import {
   HeaderBadge,
   PageTitle,
   PageSubtitle,
-  ChartsLink,
+  LinksBox,
   Controls,
   ControlGroup,
   ControlTitle,
@@ -118,13 +125,15 @@ const MapPage = () => {
             ))}
           </Select>
         </ControlGroup>
-
-        <ChartsLink as={Link} to="/charts">
-          <BarChart3 size={18} />
-          Переглянути аналітику
-        </ChartsLink>
+        <LinksBox>
+          <NavigationButton to="/charts" icon={BarChart3}>
+            Переглянути аналітику
+          </NavigationButton>
+          <NavigationButton to="/forecasting" icon={TrendingUp}>
+            Прогнозування
+          </NavigationButton>
+        </LinksBox>
       </Controls>
-
       <UkraineMap
         indicator={indicator}
         year={year}

@@ -171,30 +171,10 @@ export const Select = styled.select`
   }
 `;
 
-export const ChartsLink = styled.a`
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 13px 20px;
-  margin-left: auto;
-  border-radius: 10px;
-  background: linear-gradient(110deg, #40d7e6, #60a5fa);
-  color: #061522;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 700;
-  transition: 0.25s ease;
-
-  &:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 25px #18b7d530;
-  }
-
-  @media (max-width: 600px) {
-    margin-left: 0;
-    width: 100%;
-  }
+export const LinksBox = styled.div`
+display: flex;
+gap: 20px;
+margin-left: auto;
 `;
 
 export const MapSection = styled.section`

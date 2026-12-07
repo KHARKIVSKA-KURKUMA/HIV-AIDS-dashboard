@@ -1,6 +1,12 @@
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
-import { Activity, ArrowRight, MapPinned } from "lucide-react";
+import {
+  Activity,
+  BarChart3,
+  MapPinned,
+  TrendingUp,
+  BookOpen,
+} from "lucide-react";
 
 import data from "../../../data/HIVStats.json";
 import { MONTHS, MONTH_LABELS } from "../consts";
@@ -16,8 +22,6 @@ import {
   GradientText,
   Description,
   ButtonGroup,
-  PrimaryButton,
-  SecondaryButton,
   Visual,
   VisualCard,
   VisualHeader,
@@ -32,6 +36,8 @@ import {
   FeatureDescription,
   Footer,
 } from "./Home.styled";
+
+import NavigationButton from "../UniversalComponents/NavigationButton";
 
 const formatNumber = (value) => new Intl.NumberFormat("uk-UA").format(value);
 
@@ -106,15 +112,20 @@ const Home = () => {
           </Description>
 
           <ButtonGroup>
-            <PrimaryButton as={Link} to="/charts">
-              Переглянути аналітику
-              <ArrowRight size={19} />
-            </PrimaryButton>
+            <NavigationButton to="/charts" icon={BarChart3}>
+              Аналітика
+            </NavigationButton>
 
-            <SecondaryButton as={Link} to="/map">
-              <MapPinned size={19} />
-              Відкрити карту
-            </SecondaryButton>
+            <NavigationButton to="/map" icon={MapPinned}>
+              Карта
+            </NavigationButton>
+
+            <NavigationButton to="/forecasting" icon={TrendingUp}>
+              Прогнозування
+            </NavigationButton>
+            <NavigationButton to="/guide" icon={BookOpen}>
+              Інструкція
+            </NavigationButton>
           </ButtonGroup>
         </HeroContent>
 
@@ -198,10 +209,8 @@ const Home = () => {
 
       <Footer>
         <span>
-          © {new Date().getFullYear()} National Aerospace University «Kharkiv
-          Aviation Institute»
+          2026 National Aerospace University «Kharkiv Aviation Institute»
         </span>
-
         <span>Платформа епідеміологічної аналітики</span>
       </Footer>
     </Container>

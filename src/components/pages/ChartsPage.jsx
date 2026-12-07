@@ -13,6 +13,7 @@ import {
 
 import data from "../../../data/HIVStats.json";
 import { getUkraineStats } from "../../utils/getUkraineStats";
+import NavigationButton from "../UniversalComponents/NavigationButton";
 
 import {
   Card,
@@ -33,7 +34,7 @@ import {
   CardHeader,
   CardDescription,
   Footer,
-  MapLink,
+  LinksBox,
   EmptyState,
 } from "../ChartsComponents/ChartsPageStyled";
 
@@ -187,11 +188,14 @@ export default function ChartsPage() {
             ))}
           </Select>
         </FilterGroup>
-
-        <MapLink as={Link} to="/map">
-          <MapPinned size={18} />
-          Переглянути карту
-        </MapLink>
+        <LinksBox>
+          <NavigationButton to="/map" icon={MapPinned}>
+            Переглянути карту
+          </NavigationButton>
+          <NavigationButton to="/forecasting" icon={TrendingUp}>
+            Прогнозування
+          </NavigationButton>
+        </LinksBox>
       </Filters>
 
       <Grid>

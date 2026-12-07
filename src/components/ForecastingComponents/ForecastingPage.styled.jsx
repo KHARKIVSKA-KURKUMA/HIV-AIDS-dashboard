@@ -2,33 +2,21 @@ import styled from "styled-components";
 
 export const PageWrapper = styled.main`
   min-height: 100vh;
-  color: #f1f5f9;
-
+  padding: 45px max(24px, calc((100vw - 1280px) / 2));
+  color: #eaf2ff;
   background:
-    radial-gradient(
-      ellipse at 85% 0%,
-      rgba(56, 189, 248, 0.09),
-      transparent 40%
-    ),
-    #0b1425;
+    radial-gradient(ellipse at 80% 5%, #123a5a80, transparent 40%),
+    radial-gradient(ellipse at 5% 40%, #142b5180, transparent 45%), #08111f;
+  font-family: "Inter", sans-serif;
 
-  font-family: inherit;
-
-  *,
-  *::before,
-  *::after {
-    box-sizing: border-box;
+  @media (max-width: 700px) {
+    padding: 25px 16px;
   }
 `;
 
 export const Container = styled.div`
   max-width: 1440px;
   margin: 0 auto;
-  padding: 32px 48px 48px;
-
-  @media (max-width: 768px) {
-    padding: 20px 16px 32px;
-  }
 `;
 
 export const TopBar = styled.div`
@@ -44,29 +32,20 @@ export const BackButton = styled.a`
   display: inline-flex;
   align-items: center;
   gap: 10px;
-
   padding: 12px 18px;
-
-  color: #cbd5e1;
-  background: rgba(15, 23, 42, 0.6);
-  border: 1px solid #334155;
-  border-radius: 12px;
-
-  font-size: 14px;
-  font-weight: 500;
+  border: 1px solid #34465d;
+  border-radius: 11px;
+  color: #c5d5e8;
+  background: #ffffff08;
   text-decoration: none;
-
-  transition: all 0.25s ease;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.25s ease;
 
   &:hover {
-    color: #38bdf8;
+    color: #67e8f9;
     border-color: #38bdf8;
     transform: translateX(-3px);
-  }
-
-  &:focus-visible {
-    outline: 2px solid #38bdf8;
-    outline-offset: 4px;
   }
 `;
 
@@ -78,18 +57,14 @@ export const Hero = styled.section`
 export const Badge = styled.div`
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-
-  padding: 8px 14px;
-  margin-bottom: 20px;
-
-  color: #38bdf8;
-  background: rgba(56, 189, 248, 0.08);
-  border: 1px solid rgba(56, 189, 248, 0.2);
+  gap: 9px;
+  padding: 9px 15px;
+  border: 1px solid #28c8d34d;
   border-radius: 30px;
-
-  font-size: 13px;
-  font-weight: 500;
+  background: #19b9c516;
+  color: #67e8f9;
+  font-size: 12px;
+  font-weight: 600;
 `;
 
 export const Title = styled.h1`

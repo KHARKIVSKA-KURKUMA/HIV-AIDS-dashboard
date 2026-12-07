@@ -44,14 +44,12 @@ export default function ForecastingPage() {
             <ArrowLeft size={18} />
             На головну
           </BackButton>
-        </TopBar>
-
-        <Hero>
           <Badge>
-            <TrendingUp size={16} />
+            <TrendingUp size={18} />
             HIV Forecast
           </Badge>
-
+        </TopBar>
+        <Hero>
           <Title>
             Прогнозування <Highlight>захворюваності на ВІЛ</Highlight>
           </Title>

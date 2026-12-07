@@ -85,48 +85,9 @@ export const ButtonGroup = styled.div`
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
-`;
-
-const ButtonBase = styled.a`
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 11px;
-  padding: 16px 24px;
-  border-radius: 12px;
-  font-size: 15px;
-  font-weight: 650;
-  text-decoration: none;
-  transition: all 0.25s ease;
-
-  &:hover {
-    transform: translateY(-3px);
-  }
-
-  &:focus-visible {
-    outline: 3px solid #67e8f9;
-    outline-offset: 4px;
-  }
-`;
-
-export const PrimaryButton = styled(ButtonBase)`
-  color: #061522;
-  background: linear-gradient(110deg, #40d7e6, #60a5fa);
-  box-shadow: 0 8px 30px #18b7d525;
-
-  &:hover {
-    box-shadow: 0 12px 35px #18b7d54d;
-  }
-`;
-
-export const SecondaryButton = styled(ButtonBase)`
-  color: #e5efff;
-  border: 1px solid #34465d;
-  background: #ffffff08;
-
-  &:hover {
-    border-color: #38bdf8;
-    background: #ffffff12;
+  justify-content: space-between;
+  a {
+    width: 300px;
   }
 `;
 

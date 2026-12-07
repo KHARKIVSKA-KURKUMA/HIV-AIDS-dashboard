@@ -5,6 +5,8 @@ import ChartsPage from "./components/pages/ChartsPage";
 import { GlobalStyle } from "./GlobalStyles";
 import MapPage from "./components/pages/MapPage";
 import ForecastingPage from "./components/pages/ForecastingPage";
+import UserGuidePage from "./components/pages/UserGuidePage";
+import NotFoundPage from "./components/pages/NotFoundPage";
 
 
 function App() {
@@ -20,6 +22,8 @@ function App() {
             <Route path="charts" element={<ChartsPage />} />
             <Route path="map" element={<MapPage />} />
             <Route path="forecasting" element={<ForecastingPage />} />
+            <Route path="guide" element={<UserGuidePage />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
       </BrowserRouter>
